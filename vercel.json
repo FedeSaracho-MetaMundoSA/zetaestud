@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/zetapulso",
+      "destination": "https://zetapulso-ten.vercel.app/zetapulso"
+    },
+    {
+      "source": "/zetapulso/",
+      "destination": "https://zetapulso-ten.vercel.app/zetapulso/"
+    },
+    {
+      "source": "/zetapulso/:path*",
+      "destination": "https://zetapulso-ten.vercel.app/zetapulso/:path*"
+    }
+  ]
+}
